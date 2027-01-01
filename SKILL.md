@@ -75,3 +75,7 @@ the incomplete package instead of fetching a substitute.
   package works on your machine, then follow the workflow top to bottom.
   Scripts print plain-language results and use exit codes (0 = ok) so
   agents can branch on them.
+
+## Best practices
+
+Label at the claim, not in a footnote; state sample size and who ran the fit; publish the heavy tail, not just the median; update labels when validation improves.
